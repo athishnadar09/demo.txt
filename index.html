@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 align="center">Explore varoius tags</h1>
+    <main>
+        <hgroup>
+            <h1>HTML Elements Demo</h1>
+            <h2>Text,Media,Lists,Tables,Graphics</h2>
+        </hgroup>
+        <hr>
+        <p>
+            This is <b>Bold Text</b>,<i>italc tag</i>,<strong>strongtext</strong>
+            <em>emphasized text</em>
+        </p>
+
+        <p>
+            Chemical Formula : H<sub>2</sub>O <br>
+            Mathematical power : 10 <sup>23</sup><br>
+        </p>
+        <p>
+            Line Break example <br>
+            Word break opportunity<wbr>Here
+        </p>
+
+        <hr>
+        <h2>Lists</h2>
+        <h3>Unordered List</h3>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+        <ol type="I">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ol>
+
+        <hr>
+        <h2>Code and Output</h2>
+        <p>Inline Code :
+            <code>console.log("Hello World");</code>
+        </p>
+
+        <pre>
+            function greet(){
+                return "hello !";
+            }
+        </pre>
+
+        <p>Program Output : <output>Hello!</output></p>
+        <hr>
+        <h2>Deleted and Inserted Text</h2>
+        <p>
+            Old price : <del>500</del>
+            new price : <ins>400</ins>
+        </p>
+
+        <hr>
+        <h2>Qoutes</h2>
+        <p>
+            Short Qoute : <q>Leraning html i sfun</q>
+        </p>
+        <blockquote>HTML is the standard markup language</blockquote>
+        <hr>
+
+        <table border="1">
+            <tr>
+                <th>Name</th>
+                <th>Course</th>
+                <th>Grade</th>
+                <th>Theory Lec</th>
+                <th>Practical</th>
+                <th>code</th>
+            </tr>
+            <tr>
+                <td>Alice</td>
+                <td>HTML</td>
+                <td>A</td>
+                <td rowspan="2">1hr</td>
+                <td colspan="2">2hr</td>
+            </tr>
+            <tr>
+                <td>Bob</td>
+                <td>CSS</td>
+                <td>A2</td>
+                <td colspan="2">2hr</td>
+            </tr>
+        </table>
+
+        <h2>Image</h2>
+        <audio src=""></audio>
+
+        <video src="">
+
+        </video>
+        <hr>
+
+        <h2>Link</h2>
+        <a href="#" target="_blank">Visit Example Website</a>
+        <hr>
+        <h2>Datalist</h2>
+        <input list="language" name="language" id="">
+        <datalist id="language">
+            <option value="HTML"></option>
+            <option value="CSS"></option>
+            <option value="JavaScript"></option>
+            <option value="Python"></option>
+        </datalist>
+        <hr>
+
+        <h2>Meter</h2>
+        <p>Task completion</p>
+        <meter value="0.7">70%</meter>
+        <hr>
+
+        <h2>Figure and Figure caption</h2>
+        <figure>
+            <img src="#" alt="Figure">
+            <figcaption>Figure 1 : Sample Placeholder image</figcaption>
+        </figure>
+        <hr>
+
+        <h2>SVG Graphics</h2>
+        <svg width="200" height="100">
+            <rect width="200" height="100" style="fill: blue;"></rect>
+            <text x="50" y="55" fill="white">SVG Box</text>
+        </svg>
+
+        <h2>Canvas</h2>
+        <canvas id="myCanvas" width="200" , height="100"></canvas>
+
+
+    </main>
+    <script>
+        const canvas = document.getElementById("myCanvas");
+        const ctx = canvas.getContext("2d");
+        ctx.fillStyle = "green";
+        ctx.fillRect(10, 10, 180, 80);
+    </script>
+
+    
+</body>
+
+</html>
